@@ -4,30 +4,89 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Fermle - A daily Fermi estimation game. Guess orders of magnitude and test your estimation skills. Like Wordle, but for numbers.">
+    <title>Fermle: daily Fermi estimation game with a market-maker mode</title>
+    <meta name="description" content="A free daily Fermi estimation puzzle. Find the right order of magnitude in five guesses, or quote a bid and an ask like a market maker. New question every day.">
     <meta name="keywords" content="Fermi estimation, daily puzzle, number game, Wordle, estimation game, order of magnitude">
-    <meta property="og:title" content="Fermle - Daily Estimation Game">
-    <meta property="og:description" content="How good are your Fermi estimation skills? Play daily and compete on the leaderboard.">
-    <meta property="og:url" content="https://fermle.io">
+    <meta name="author" content="Arvorithm Labs Ltd">
+    <meta name="copyright" content="© 2026 Arvorithm Labs Ltd">
     <meta name="theme-color" content="#1a1a2e" />
-    <meta name="author" content="Arv Hughes">
-    <meta name="copyright" content="© 2026 Arv Hughes">
-    
+    <link rel="canonical" href="https://fermle.io/">
 
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Fermle">
+    <meta property="og:title" content="Fermle: the daily Fermi estimation game">
+    <meta property="og:description" content="One estimation question a day. Get the order of magnitude, then see how tight a market you can make on the answer.">
+    <meta property="og:url" content="https://fermle.io/">
+    <meta property="og:image" content="https://fermle.io/og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Fermle, the daily Fermi estimation game">
 
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Fermle: the daily Fermi estimation game">
+    <meta name="twitter:description" content="One estimation question a day. Get the order of magnitude, then see how tight a market you can make on the answer.">
+    <meta name="twitter:image" content="https://fermle.io/og.png">
+    <meta name="twitter:image:alt" content="Fermle, the daily Fermi estimation game">
 
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://fermle.io/#website",
+          "name": "Fermle",
+          "url": "https://fermle.io/",
+          "description": "A free daily Fermi estimation puzzle. Find the right order of magnitude in five guesses, or quote a bid and an ask like a market maker. New question every day.",
+          "publisher": { "@id": "https://fermle.io/#publisher" }
+        },
+        {
+          "@type": "VideoGame",
+          "@id": "https://fermle.io/#game",
+          "name": "Fermle",
+          "url": "https://fermle.io/",
+          "description": "A free daily Fermi estimation puzzle. Find the right order of magnitude in five guesses, or quote a bid and an ask like a market maker. New question every day.",
+          "genre": ["Puzzle", "Trivia"],
+          "gamePlatform": "Web browser",
+          "applicationCategory": "GameApplication",
+          "operatingSystem": "Any",
+          "playMode": "SinglePlayer",
+          "isAccessibleForFree": true,
+          "datePublished": "2026-01-09",
+          "publisher": { "@id": "https://fermle.io/#publisher" }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://fermle.io/#publisher",
+          "name": "Arvorithm",
+          "legalName": "Arvorithm Labs Ltd",
+          "email": "hello@arvorithm.com"
+        }
+      ]
+    }
+    </script>
 
-    
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
-    
-    <title>Fermle - Daily Estimation Game</title>
-    <script type="module" crossorigin src="/assets/index-CjjFTZG4.js"></script>
+    <script type="module" crossorigin src="/assets/index-BD_8GXTT.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-DCc2mPHr.css">
   </head>
-  <body>
-    <div id="root"></div>
+  <body style="margin:0;background:#1a1a2e">
+    <div id="root">
+      <!-- Shown until the app loads; React replaces everything inside #root on mount. -->
+      <div style="min-height:100vh;background:linear-gradient(135deg,#1a1a2e 0%,#16213e 50%,#0f3460 100%);display:flex;justify-content:center;align-items:flex-start;padding:20px;font-family:'JetBrains Mono','Fira Code','SF Mono',monospace;text-align:center">
+        <main style="width:100%;max-width:480px;padding-top:20px">
+          <h1 style="font-size:48px;font-weight:800;color:#e94560;margin:0;letter-spacing:8px;text-shadow:0 0 40px rgba(233,69,96,0.5)">FERMLE</h1>
+          <p style="color:#a0a0a0;font-size:14px;margin:8px 0 0;letter-spacing:2px;text-transform:uppercase">A daily Fermi estimation game.</p>
+          <p style="color:rgba(255,255,255,0.8);font-family:'Space Grotesk','Inter',sans-serif;font-size:16px;line-height:1.6;margin:32px 0 0">One question a day with a number for an answer: how many piano tuners work in Chicago, how many heartbeats in a lifetime. In Classic you get five guesses to land on the right order of magnitude, then one shot at the exact figure. In Advanced you quote a bid and an ask, the way a market maker would, and score more for a tighter spread.</p>
+          <p style="color:#a0a0a0;font-size:13px;margin:24px 0 0">Loading today's question...</p>
+          <p style="font-size:13px;margin:16px 0 0"><a href="/about.html" style="color:#e9a560">About Fermle</a></p>
+        </main>
+      </div>
+    </div>
   </body>
 </html>
